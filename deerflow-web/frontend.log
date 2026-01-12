@@ -1,0 +1,13 @@
+
+> deerflow-web@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.81.115:3000
+
+✓ Starting...
+✓ Ready in 619ms
+ GET / 200 in 268ms (compile: 194ms, render: 74ms)
+ GET /workflow/run_1767751231864_8e53c20c 200 in 244ms (compile: 235ms, render: 9ms)
+[?25h
